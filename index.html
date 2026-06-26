@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arsenal Matchday Hype Room</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+    <div class="stadium-lights" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <main class="hype-room">
+      <section class="hero-panel" aria-label="Arsenal matchday hype room">
+        <div class="broadcast-tag">
+          <span class="live-dot"></span>
+          Live from North London
+        </div>
+
+        <div class="hero-grid">
+          <section class="main-stage">
+            <div class="cannon-mark" aria-label="Original cannon-style graphic">
+              <div class="cannon-barrel"></div>
+              <div class="cannon-wheel"></div>
+              <div class="cannon-spark"></div>
+            </div>
+
+            <p class="eyebrow">Matchday Hype Room</p>
+            <h1>Arsenal</h1>
+            <p class="tagline">Red lights. White noise. Gold-standard pressure.</p>
+
+            <div class="scoreboard" aria-label="Match scoreboard">
+              <div class="team">
+                <span class="team-code">ARS</span>
+                <strong id="homeScore">3</strong>
+              </div>
+              <div class="match-core">
+                <span id="matchMinute">77'</span>
+                <span class="versus">vs</span>
+                <span id="matchStatus">HYPE MODE</span>
+              </div>
+              <div class="team away">
+                <span class="team-code">TOT</span>
+                <strong id="awayScore">1</strong>
+              </div>
+            </div>
+
+            <div class="countdown-wrap" aria-label="Countdown to kickoff">
+              <span>Kickoff sequence</span>
+              <div id="countdown" class="countdown">00:00:00</div>
+            </div>
+
+            <div class="action-row">
+              <button id="hypeButton" class="hype-button" type="button">
+                Fire Up The Room
+              </button>
+              <button id="scoreButton" class="ghost-button" type="button">
+                Simulate Goal
+              </button>
+            </div>
+          </section>
+
+          <aside class="control-tower" aria-label="Matchday control tower">
+            <div class="hud-header">
+              <span>Signal</span>
+              <strong id="signalLevel">98%</strong>
+            </div>
+            <div class="energy-meter" aria-label="Crowd energy">
+              <span id="energyFill"></span>
+            </div>
+            <div class="radar">
+              <span></span>
+              <span></span>
+              <span></span>
+              <div class="radar-sweep"></div>
+            </div>
+            <div class="stat-list">
+              <div>
+                <span>Tempo</span>
+                <strong id="tempoStat">Relentless</strong>
+              </div>
+              <div>
+                <span>Press</span>
+                <strong>High</strong>
+              </div>
+              <div>
+                <span>Noise</span>
+                <strong id="noiseStat">Deafening</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Supporter chants">
+        <div id="chantTrack" class="ticker-track"></div>
+      </section>
+
+      <section class="lower-grid">
+        <article class="spotlight-card" aria-label="Player spotlight">
+          <div class="card-topline">
+            <span>Spotlight</span>
+            <span id="playerNumber">07</span>
+          </div>
+          <h2 id="playerName">Saka</h2>
+          <p id="playerRole">Right wing ignition</p>
+          <div class="player-visual" aria-hidden="true">
+            <div class="shirt"></div>
+            <div class="pulse-ring"></div>
+          </div>
+          <div class="mini-stats">
+            <span id="playerStatOne">Acceleration 94</span>
+            <span id="playerStatTwo">Composure 91</span>
+            <span id="playerStatThree">Crowd lift 99</span>
+          </div>
+        </article>
+
+        <article class="timeline-card" aria-label="Hype timeline">
+          <div class="card-topline">
+            <span>Pre-match sequence</span>
+            <span id="sequenceStatus">Armed</span>
+          </div>
+          <ol class="timeline">
+            <li>
+              <span>01</span>
+              <strong>Lights Drop</strong>
+            </li>
+            <li>
+              <span>02</span>
+              <strong>North Bank Roars</strong>
+            </li>
+            <li>
+              <span>03</span>
+              <strong>Cannon Charge</strong>
+            </li>
+            <li>
+              <span>04</span>
+              <strong>Kickoff Burst</strong>
+            </li>
+          </ol>
+        </article>
+
+        <article class="pitch-card" aria-label="Stylized football pitch">
+          <div class="card-topline">
+            <span>Formation</span>
+            <span>4-3-3</span>
+          </div>
+          <div class="pitch">
+            <span class="player-dot dot-1"></span>
+            <span class="player-dot dot-2"></span>
+            <span class="player-dot dot-3"></span>
+            <span class="player-dot dot-4"></span>
+            <span class="player-dot dot-5"></span>
+            <span class="player-dot dot-6"></span>
+            <span class="player-dot dot-7"></span>
+            <span class="player-dot dot-8"></span>
+            <span class="player-dot dot-9"></span>
+            <span class="player-dot dot-10"></span>
+            <span class="player-dot dot-11"></span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div id="celebration" class="celebration" aria-hidden="true">
+      <span>Goal</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
